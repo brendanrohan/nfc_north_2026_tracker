@@ -463,6 +463,20 @@
   .standings-table td:not(:first-child) { text-align: center; font-family: 'DM Mono', monospace; }
   .standings-table tr:last-child td { border-bottom: none; }
   .standings-table tr:hover td { background: rgba(255,255,255,.02); }
+  .standings-table .pyth-col { color: var(--gold); font-size: .82rem; }
+  .standings-table .diff.positive { color: var(--green); }
+  .standings-table .diff.negative { color: var(--red); }
+  .standings-note {
+    font-family: 'DM Mono', monospace;
+    font-size: .7rem;
+    color: var(--muted);
+    margin-top: 1rem;
+    line-height: 1.5;
+  }
+  @media (max-width: 700px) {
+    .standings-table .pyth-col { display: none; }
+    .standings-table th.pyth-col { display: none; }
+  }
 
   .team-name-cell {
     display: flex;
@@ -875,16 +889,18 @@
     <div class="section-line"></div>
   </div>
   <div class="card">
-    <table class="standings-table">
+    <table class="standings-table" id="standings-table">
       <thead>
         <tr>
           <th>Team</th>
           <th>W</th><th>L</th><th>T</th><th>Pct</th>
           <th style="text-align:center;">Div</th>
+          <th>PF</th><th>PA</th>
+          <th class="pyth-col">Exp W%</th><th class="pyth-col">Exp W</th><th class="pyth-col">Diff</th>
         </tr>
       </thead>
       <tbody>
-        <tr>
+        <tr data-team="bears">
           <td>
             <div class="team-name-cell">
               <img src="images/bears.png" alt="Bears" style="width:24px;height:24px;object-fit:contain;">
@@ -893,11 +909,16 @@
           </td>
           <td class="record-w">10</td>
           <td class="record-l">2</td>
-          <td>0</td>
+          <td class="record-t">0</td>
           <td>.833</td>
           <td style="text-align:center;color:var(--muted);font-family:'DM Mono',monospace;font-size:.82rem;">1-2</td>
+          <td class="pf">—</td>
+          <td class="pa">—</td>
+          <td class="exp-pct pyth-col">—</td>
+          <td class="exp-wins pyth-col">—</td>
+          <td class="diff pyth-col">—</td>
         </tr>
-        <tr>
+        <tr data-team="lions">
           <td>
             <div class="team-name-cell">
               <img src="images/lions.png" alt="Lions" style="width:24px;height:24px;object-fit:contain;">
@@ -906,11 +927,16 @@
           </td>
           <td class="record-w">9</td>
           <td class="record-l">3</td>
-          <td>0</td>
+          <td class="record-t">0</td>
           <td>.750</td>
           <td style="text-align:center;color:var(--muted);font-family:'DM Mono',monospace;font-size:.82rem;">2-1</td>
+          <td class="pf">—</td>
+          <td class="pa">—</td>
+          <td class="exp-pct pyth-col">—</td>
+          <td class="exp-wins pyth-col">—</td>
+          <td class="diff pyth-col">—</td>
         </tr>
-        <tr>
+        <tr data-team="vikings">
           <td>
             <div class="team-name-cell">
               <img src="images/vikings.png" alt="Vikings" style="width:24px;height:24px;object-fit:contain;">
@@ -919,11 +945,16 @@
           </td>
           <td class="record-w">9</td>
           <td class="record-l">3</td>
-          <td>0</td>
+          <td class="record-t">0</td>
           <td>.750</td>
           <td style="text-align:center;color:var(--green);font-family:'DM Mono',monospace;font-size:.82rem;font-weight:500;">3-1</td>
+          <td class="pf">—</td>
+          <td class="pa">—</td>
+          <td class="exp-pct pyth-col">—</td>
+          <td class="exp-wins pyth-col">—</td>
+          <td class="diff pyth-col">—</td>
         </tr>
-        <tr>
+        <tr data-team="packers">
           <td>
             <div class="team-name-cell">
               <img src="images/packers.png" alt="Packers" style="width:24px;height:24px;object-fit:contain;">
@@ -932,12 +963,18 @@
           </td>
           <td class="record-w">7</td>
           <td class="record-l">5</td>
-          <td>0</td>
+          <td class="record-t">0</td>
           <td>.583</td>
           <td style="text-align:center;color:var(--red);font-family:'DM Mono',monospace;font-size:.82rem;">1-3</td>
+          <td class="pf">—</td>
+          <td class="pa">—</td>
+          <td class="exp-pct pyth-col">—</td>
+          <td class="exp-wins pyth-col">—</td>
+          <td class="diff pyth-col">—</td>
         </tr>
       </tbody>
     </table>
+    <p class="standings-note">Pythagorean expected wins estimates wins from points scored and allowed. A positive Diff means a team has won more games than its scoring margin suggests.</p>
   </div>
 </section>
 
@@ -1815,6 +1852,93 @@
   }, { threshold: 0.3, rootMargin: '-60px 0px 0px 0px' });
 
   sections.forEach(s => observer.observe(s));
+})();
+
+/* Pythagorean Expected Wins Calculator */
+(function() {
+  const PYTHAGOREAN_EXPONENT = 2.37; // NFL standard exponent, easy to adjust
+
+  function calculatePythagorean(pf, pa, gamesPlayed) {
+    // Handle edge cases
+    if (gamesPlayed === 0 || (pf === 0 && pa === 0) || pf === null || pa === null) {
+      return { expPct: null, expWins: null };
+    }
+
+    const pfPow = Math.pow(pf, PYTHAGOREAN_EXPONENT);
+    const paPow = Math.pow(pa, PYTHAGOREAN_EXPONENT);
+
+    // Avoid division by zero
+    if (pfPow + paPow === 0) {
+      return { expPct: null, expWins: null };
+    }
+
+    const expPct = pfPow / (pfPow + paPow);
+    const expWins = expPct * gamesPlayed;
+
+    return { expPct, expWins };
+  }
+
+  function updateStandingsTable(pointsData) {
+    const table = document.getElementById('standings-table');
+    if (!table) return;
+
+    const rows = table.querySelectorAll('tbody tr[data-team]');
+
+    rows.forEach(row => {
+      const teamKey = row.getAttribute('data-team');
+      const teamData = pointsData.teams[teamKey];
+
+      if (!teamData) return;
+
+      const pf = teamData.pf;
+      const pa = teamData.pa;
+
+      // Get W, L, T from the row
+      const wins = parseInt(row.querySelector('.record-w')?.textContent) || 0;
+      const losses = parseInt(row.querySelector('.record-l')?.textContent) || 0;
+      const ties = parseInt(row.querySelector('.record-t')?.textContent) || 0;
+      const gamesPlayed = wins + losses + ties;
+
+      // Update PF and PA cells
+      const pfCell = row.querySelector('.pf');
+      const paCell = row.querySelector('.pa');
+      if (pfCell) pfCell.textContent = pf !== null ? pf : '—';
+      if (paCell) paCell.textContent = pa !== null ? pa : '—';
+
+      // Calculate Pythagorean values
+      const { expPct, expWins } = calculatePythagorean(pf, pa, gamesPlayed);
+
+      // Update computed cells
+      const expPctCell = row.querySelector('.exp-pct');
+      const expWinsCell = row.querySelector('.exp-wins');
+      const diffCell = row.querySelector('.diff');
+
+      if (expPct !== null && expWins !== null) {
+        if (expPctCell) expPctCell.textContent = (expPct * 100).toFixed(1) + '%';
+        if (expWinsCell) expWinsCell.textContent = expWins.toFixed(1);
+
+        if (diffCell) {
+          const diff = wins - expWins;
+          const diffRounded = diff.toFixed(1);
+          const sign = diff > 0 ? '+' : '';
+          diffCell.textContent = sign + diffRounded;
+          diffCell.classList.remove('positive', 'negative');
+          if (diff > 0) diffCell.classList.add('positive');
+          else if (diff < 0) diffCell.classList.add('negative');
+        }
+      } else {
+        if (expPctCell) expPctCell.textContent = '—';
+        if (expWinsCell) expWinsCell.textContent = '—';
+        if (diffCell) diffCell.textContent = '—';
+      }
+    });
+  }
+
+  // Fetch points data and update table
+  fetch('data/points.json')
+    .then(response => response.json())
+    .then(data => updateStandingsTable(data))
+    .catch(err => console.log('Points data not loaded:', err.message));
 })();
 
 </script>
