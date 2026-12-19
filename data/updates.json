@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-18T17:08:41.614195+00:00",
+  "last_updated": "2026-12-19T16:17:21.418709+00:00",
   "teams": {
     "bears": {
       "name": "Chicago Bears",
-      "summary": "The Chicago Bears, riding an eight-game winning streak at 11-2, released their final Week 15 injury report ahead of Saturday's crucial matchup against Josh Allen and the Buffalo Bills, with D'Andre Swift set to return while four other players were ruled out, and Coby Bryant's injured reserve practice window officially opened . The team also announced that ticket sales for potential home playoff games at Soldier Field will begin Thursday, December 17 at 11:00 a.m."
+      "summary": "The Chicago Bears, currently 11-2 and riding an eight-game winning streak, are preparing for a pivotal Week 15 matchup against the Buffalo Bills, with their final injury report ruling out tight end Colston Loveland, offensive tackle Ozzy Trapilo, safety Cam Lewis, and cornerback Clark Phillips III. Four Bears players have been ruled out of Saturday night's game in Buffalo: tight end Colston Loveland (knee), offensive tackle Ozzy Trapilo (foot), safety Cam Lewis (ankle) and cornerback Clark Phillips III (knee)."
     },
     "lions": {
       "name": "Detroit Lions",
-      "summary": "The Detroit Lions' offensive line injuries have mounted significantly ahead of their Week 15 clash with the Vikings, as with Penei Sewell sidelined with a knee injury, the Lions will now be without both of their starting offensive tackles , while the team has lost a third tackle to a long-term injury in just two weeks, with Devin Cochran now out for the season . Amid the shorthanded line, there was a bright spot as running back Jahmyr Gibbs was back on the practice field Thursday and said his ankle felt good, a good sign he's trending in the right direction to play Sunday in a pivotal NFC North matchup in Minnesota."
+      "summary": "The Detroit Lions are preparing for a pivotal Week 15 NFC North showdown against the Minnesota Vikings, with running back Jahmyr Gibbs trending toward playing after practicing Thursday and reporting his ankle felt good, though Isiah Pacheco's status remains in doubt. The team also upheld safety Chuck Clark's suspension, ruling him out for the Vikings game, and has been dealing with a rash of offensive line injuries, including Devin Cochran being lost for the season."
     },
     "packers": {
       "name": "Green Bay Packers",
-      "summary": "Running back Josh Jacobs did not practice Thursday, continuing to work through a broken finger and injured quad, and also missed the session due to illness , while receiver Skyy Moore was listed as a limited participant due to a rib injury that previously kept him out of a game . Away from injuries, Packers linebacker Edgerrin Cooper handed out holiday gifts to students at Howe Elementary School in Green Bay, distributing board games, card games and toys collected during a \"Holiday Huddle\" event ."
+      "summary": "The Green Bay Packers' playoff hopes grew dimmer this week after the team dropped to 7-6, with a loss to the Buffalo Bills in a 40-37 meltdown making a trip to the playoffs now seem all but impossible. Amid the slide, scrutiny has intensified around head coach Matt LaFleur, as he faces real pressure for the first time in his tenure, with the team's struggles restarting conversation about whether Green Bay should keep him for 2027."
     },
     "vikings": {
       "name": "Minnesota Vikings",
-      "summary": "The Minnesota Vikings, sitting at 10-3, are gearing up for a pivotal Sunday Night Football showdown against the rival Detroit Lions in Week 15, with their injury report bringing mostly good news as the team could be at close to full strength. Vikings could be at close to full strength in key game against arch-rival Lions, with their first injury report of Week 15 being mostly good news."
+      "summary": "The Vikings (10-3) are gearing up for a huge Week 15 showdown against the Detroit Lions, with their injury report showing improvement as key players are set to return while a question remains at tight end depth. The Vikings are getting healthier ahead of Sunday night's matchup with Detroit, but their depth at tight end could be tested again."
     }
   }
 }
