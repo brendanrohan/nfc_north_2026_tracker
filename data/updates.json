@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-19T16:17:21.418709+00:00",
+  "last_updated": "2026-12-20T16:32:42.764892+00:00",
   "teams": {
     "bears": {
       "name": "Chicago Bears",
-      "summary": "The Chicago Bears, currently 11-2 and riding an eight-game winning streak, are preparing for a pivotal Week 15 matchup against the Buffalo Bills, with their final injury report ruling out tight end Colston Loveland, offensive tackle Ozzy Trapilo, safety Cam Lewis, and cornerback Clark Phillips III. Four Bears players have been ruled out of Saturday night's game in Buffalo: tight end Colston Loveland (knee), offensive tackle Ozzy Trapilo (foot), safety Cam Lewis (ankle) and cornerback Clark Phillips III (knee)."
+      "summary": "The Chicago Bears' eight-game winning streak came to an end on Saturday night as Josh Allen and the Buffalo Bills fired 4 TD passes to edge the Bears and clinch the AFC East , with the loss snapping Chicago's eight-game winning streak and dropping the team to 11-3 . Despite the 34-28 setback, Chicago's offense stayed hot as the Bears have now scored 21 or more points in nine straight games, matching the longest in-season streak in franchise history, previously achieved by the 2018 and 1949 Bears teams ."
     },
     "lions": {
       "name": "Detroit Lions",
-      "summary": "The Detroit Lions are preparing for a pivotal Week 15 NFC North showdown against the Minnesota Vikings, with running back Jahmyr Gibbs trending toward playing after practicing Thursday and reporting his ankle felt good, though Isiah Pacheco's status remains in doubt. The team also upheld safety Chuck Clark's suspension, ruling him out for the Vikings game, and has been dealing with a rash of offensive line injuries, including Devin Cochran being lost for the season."
+      "summary": "The Detroit Lions (10-3) are preparing for a pivotal Week 15 \"Sunday Night Football\" showdown against the Minnesota Vikings, with running back Jahmyr Gibbs expected back in the starting lineup, though reserves Sione Vaki and Isiah Pacheco have been ruled out. The Lions and Vikings have declared their injury designations ahead of their Week 15 NFC North showdown, with coach Dan Campbell expecting starter Jahmyr Gibbs to return, while reserve running backs Sione Vaki and Isiah Pacheco have been ruled out."
     },
     "packers": {
       "name": "Green Bay Packers",
-      "summary": "The Green Bay Packers' playoff hopes grew dimmer this week after the team dropped to 7-6, with a loss to the Buffalo Bills in a 40-37 meltdown making a trip to the playoffs now seem all but impossible. Amid the slide, scrutiny has intensified around head coach Matt LaFleur, as he faces real pressure for the first time in his tenure, with the team's struggles restarting conversation about whether Green Bay should keep him for 2027."
+      "summary": "The Green Bay Packers placed defensive tackle Karl Brooks on injured reserve after he suffered a knee injury in the loss to the Buffalo Bills, with the move sidelining him for the rest of the regular season. Brooks was already ruled out for Sunday's game against the Dolphins due to a knee injury that he sustained in Week 14 against the Bills, and the injury is severe enough for him to go on IR, meaning Brooks will be sidelined for the rest of the regular season , adding to a defense already thinned by other injuries ahead of Green Bay's crucial Week 15 matchup with Miami."
     },
     "vikings": {
       "name": "Minnesota Vikings",
-      "summary": "The Vikings (10-3) are gearing up for a huge Week 15 showdown against the Detroit Lions, with their injury report showing improvement as key players are set to return while a question remains at tight end depth. The Vikings are getting healthier ahead of Sunday night's matchup with Detroit, but their depth at tight end could be tested again."
+      "summary": "The Vikings are preparing for a pivotal Week 15 showdown against the Detroit Lions on Sunday Night Football, a matchup that will mark only the third time two 10-plus-win teams have met in that primetime slot during the NBC era. Minnesota enters the game with momentum after a gritty 10-9 win over the Patriots, but faces key questions with Andrew Van Ginkel and Gavin Bartholomew on injured reserve while the defense, praised by a team legend, tries to carry an offense still searching for consistency."
     }
   }
 }
