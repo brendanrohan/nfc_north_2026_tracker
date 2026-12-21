@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-21T14:51:21.367691+00:00",
+  "last_updated": "2026-12-21T20:37:24.876380+00:00",
   "teams": {
     "bears": {
       "name": "Chicago Bears",
-      "summary": "The Chicago Bears are dealing with a secondary crisis heading into Week 16, as head coach Ben Johnson delivered bad news on safeties Dillon Thieneman and Elijah Hicks, who join Kyler Gordon among the injured defensive backs. To address the shortage, the Bears are bringing back CJ Gardner-Johnson as secondary help."
+      "summary": "The Bears are dealing with a secondary injury crisis heading into their Week 16 matchup against the Packers, with safety Dillon Thieneman ruled out due to a concussion and Kyler Gordon and Elijah Hicks also banged up, prompting Ben Johnson to deliver bad news on their statuses. Chicago Bears head coach Ben Johnson had bad news for the Week 16 statuses of safeties Dillon Thieneman and Elijah Hicks, prompting the team to bring back CJ Gardner-Johnson as an answer to their secondary challenges."
     },
     "lions": {
       "name": "Detroit Lions",
-      "summary": "The Detroit Lions defeated the Minnesota Vikings 27-24 in a critical Week 15 showdown, though the victory was clouded by star receiver Amon-Ra St. Brown leaving the game twice with a rib injury, stumbling to the sideline before heading into Detroit's medical tent and being officially listed as questionable to return ."
+      "summary": "The Detroit Lions defeated the Minnesota Vikings 27-24, with the defense and Jahmyr Gibbs leading the way to a key NFC North victory that forces a tie for first with the Bears . The win was overshadowed by injury concerns as star WR Amon-Ra St."
     },
     "packers": {
       "name": "Green Bay Packers",
-      "summary": "The Green Bay Packers beat the Miami Dolphins 28-7 at Lambeau Field in Week 15, with Green Bay rushing for a season-high 163 yards while staying in the NFC playoff chase at 8-6 . Jordan Love and Josh Jacobs led the offensive effort, as Jacobs scored a touchdown and Love connected with Watson on a 29th touchdown pass of the season , though the win came amid injury concerns after Karl Brooks was placed on injured reserve following a knee injury, ruling him out for the rest of the regular season ."
+      "summary": "The Green Bay Packers defeated the Miami Dolphins 28-7 on Sunday, improving to 8-6 and keeping their NFC playoff hopes alive, with Jordan Love throwing for 262 yards and three touchdowns while Josh Jacobs ran for 105 yards and a score. Amid the win, Green Bay also made roster moves, placing defensive tackle Karl Brooks on injured reserve with a knee injury suffered against Buffalo and elevating TE Drake Dabney and DT Mazi Smith for the game, while the team separately addressed backfield depth through a trade with Pittsburgh."
     },
     "vikings": {
       "name": "Minnesota Vikings",
-      "summary": "The Minnesota Vikings suffered a crushing Week 16 loss to the Detroit Lions, which saw their NFC North chances evaporate and prevented them from moving up in the NFC playoff picture on Sunday . The defeat comes as a significant setback for Kevin O'Connell's squad, who had entered the matchup looking to seize first place in the division."
+      "summary": "The Minnesota Vikings suffered a costly 27-24 Sunday Night Football loss to the Detroit Lions, as Detroit improved to 11-3 with the season sweep and a share of the NFC North lead, while Minnesota fell to 10-4 . The Vikings have now lost twice this year to the Lions, who are a game ahead of them in the division and hold the tiebreaker, meaning Minnesota will likely need to win out and get help from former quarterback J.J."
     }
   }
 }
