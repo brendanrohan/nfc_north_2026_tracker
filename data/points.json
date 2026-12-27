@@ -1,6 +1,6 @@
 {
   "description": "Points scored (PF) and points allowed (PA) for Pythagorean expected wins calculation. Update these values after each game week.",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "teams": {
     "bears": {
       "name": "Chicago Bears",
@@ -14,8 +14,8 @@
     },
     "vikings": {
       "name": "Minnesota Vikings",
-      "pf": 278,
-      "pa": 230
+      "pf": 288,
+      "pa": 247
     },
     "packers": {
       "name": "Green Bay Packers",
