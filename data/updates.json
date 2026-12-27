@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-26T17:09:43.137225+00:00",
+  "last_updated": "2026-12-27T17:38:40.872139+00:00",
   "teams": {
     "bears": {
       "name": "Chicago Bears",
-      "summary": "The Chicago Bears clinched a playoff berth after beating the Green Bay Packers 21-19 on Christmas Day at Soldier Field, improving to 12-3 on the season. The win was overshadowed by a scary injury to running back Kyle Monangai, who went down after a late hit from Packers linebacker Zaire Franklin that teammates called \"dirty,\" though reports indicated his ACL remained intact."
+      "summary": "The Bears received encouraging injury news as running back Kyle Monangai's MRI revealed only an MCL sprain, with sources confirming his ACL is intact with no meniscus damage, calling it the best-case scenario for Chicago after Packers linebacker Zaire Franklin's late hit during Friday's Christmas Day win. With that 21-19 victory over Green Bay already clinching a playoff berth, the Bears can now clinch an NFC North title with a win over the Lions in Week 17 , putting them one game away from back-to-back division championships."
     },
     "lions": {
       "name": "Detroit Lions",
-      "summary": "The Detroit Lions clinched a playoff berth for the third time in four years after the Chicago Bears defeated the Green Bay Packers in Week 16, improving the team's record to 11-3 on the season. The Detroit Lions clinched a playoff spot following the Chicago Bears' Week 16 victory over the Green Bay Packers, marking their return to the postseason for the third time in four years."
+      "summary": "The Detroit Lions officially clinched a 2026 NFL playoff berth for the third time in four years after the Chicago Bears defeated the Green Bay Packers on Christmas Day. The Detroit Lions clinched a playoff spot following the Chicago Bears' Week 16 victory over the Green Bay Packers, marking their return to the playoffs for the third time in four years."
     },
     "packers": {
       "name": "Green Bay Packers",
-      "summary": "The Green Bay Packers suffered a tough 21-19 Christmas Day loss to the rival Chicago Bears, as a late two-point conversion attempt and onside kick both failed, with the result clinching a playoff berth for Chicago. The defeat has significantly damaged Green Bay's own playoff hopes, dropping them to 8-6 and leaving coach Matt LaFleur saying his team \"battled to the end\" despite the heartbreaking finish."
+      "summary": "The Green Bay Packers suffered a tough 21-19 Christmas Day loss to the Chicago Bears, a defeat that officially clinched a playoff berth for Chicago while leaving Green Bay's own postseason hopes hanging by a thread. The biggest storyline out of the game involves linebacker Zaire Franklin, who is on the NFL's radar after injuring Bears running back Kyle Monangai late in the fourth quarter , with his agent Drew Rosenhaus publicly backing his account amid the ongoing NFL investigation."
     },
     "vikings": {
       "name": "Minnesota Vikings",
-      "summary": "The Minnesota Vikings (10-4) are set to host the Washington Commanders (6-7-1) in a primetime Week 16 matchup Saturday night at U.S. Bank Stadium, with Washington facing elimination from playoff contention with a loss combined with a Giants win ."
+      "summary": "The Minnesota Vikings fell 17-10 to the Washington Commanders in Week 16, dropping to 10-5 after an interception sealed a disappointing red-zone turnover-plagued loss. Kicker Will Reichard had hit a 55-yard field goal to extend the lead and Justin Jefferson reached 1,000 receiving yards for the seventh straight year, but the defense couldn't force a turnover from Jayden Daniels and the Commanders late in the game."
     }
   }
 }
